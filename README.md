@@ -8,7 +8,7 @@ Nothing to install. It opens in any browser on Windows, Mac, Linux or a phone. T
 
 ![The window after a finished claim: case facts, amounts, contract check and documents](docs/window.png)
 
-> **This is a demo.** The calculation rules, document list, form, company and all data are made up. It is not legal advice.
+> **Portfolio version.** I adapted this tool only to show my work: the calculation rules, document list, form, company and all data are made up. It does not show any company's real process. It is not legal advice.
 
 ## What it does
 
