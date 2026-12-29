@@ -2,9 +2,9 @@
 
 A desktop tool for preparing a loan company's claim in insolvency proceedings. It joins the loan data with the insolvency register, calculates the claim, watches the case folder for missing documents, and produces a checked PDF with its attachments.
 
-### ▶ [Try it in your browser](https://matush77.github.io/insolvency-claim-tool/)
+**The problem:** when a client becomes insolvent, the loan company has to send the court a claim. By hand, that means copying data from two systems, calculating interest, and finding and attaching the right documents.
 
-Nothing to install. It opens in any browser on Windows, Mac, Linux or a phone. Try a missing document, a contract that differs, or data of another person.
+**The result:** at work, the original tool took me from about 7 to more than 30 claims a day. It takes the loan data from the company's portal and the case from the insolvency register (ISIR), and fills in the real official form.
 
 ![The window after a finished claim: case facts, amounts, contract check and documents](docs/window.png)
 
@@ -63,8 +63,6 @@ To see the checks at work, press Ctrl+O before step 2 and delete a PDF from the 
 | Interest | contract's yearly rate on the principal, from the last payment to the insolvency start |
 | Default interest | 10 % a year on each missed instalment, from its own due date |
 | Reminders | 100 Kč each, at most 5 |
-
-The browser demo is in [`docs/`](docs). It repeats the rules in JavaScript, and [a test](tests/test_web_demo.py) compares its results with the Python code.
 
 ## Design decisions
 
